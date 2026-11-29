@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-11-28** (UC-001–UC-351 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-11-29** (UC-001–UC-354 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -704,3 +704,13 @@ Vedi [indice del 27 novembre](INDEX-2026-11-27.md) per confronto anti-duplicati,
 | [UC-351](uc-351-offline-ai-label-taxonomy-split-reannotation-ferry.md) | Dataset AI: divisione di classi e riannotazione selettiva | preservare label storiche e richiedere evidenze per classi figlie, senza fabbricare ground truth o metriche comparabili |
 
 Vedi [indice del 28 novembre](INDEX-2026-11-28.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, meteorologica o AI dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-11-29 — risposte negative circoscritte, saturazione IoT e verifica PDF
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-352](uc-352-scoped-negative-content-lookup-cache-ferry.md) | Ricerca EXACT: cache negativa circoscritta | evitare retry inutili presso una cache senza trasformare un MISS locale in assenza globale |
+| [UC-353](uc-353-school-light-sensor-saturation-range-evidence-ferry.md) | IoT: illuminamento fuori scala e cambio di sensibilità | distinguere misure valide, sature, mancanti e transizioni senza inventare valori o limiti |
+| [UC-354](uc-354-raiatea-pdf-hidden-layer-redaction-release-gate.md) | Raiatea: verifica del PDF oscurato prima del rilascio | bloccare residui nascosti e indicizzazione non autorizzata, legando l'approvazione all'esatto derivato |
+
+Vedi [indice del 29 novembre](INDEX-2026-11-29.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di anonimizzazione dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
