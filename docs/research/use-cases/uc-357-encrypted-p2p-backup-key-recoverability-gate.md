@@ -1,0 +1,24 @@
+# UC-357 — Backup cifrato P2P: verificare recuperabilità dei dati e delle chiavi separatamente
+
+**Stato:** proposta documentale del 30 novembre 2026; non implementata né collaudata. Difficoltà alta. Nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Problema e attori
+Tre laboratori conservano copie cifrate di un archivio didattico fittizio. Dopo sostituzione di un PC, tutti i byte del backup sono disponibili e integri ma manca la chiave di una vecchia epoca. Il ripristino non è realmente utilizzabile. Attori: produttore del backup, cache autorizzate, responsabili adulti delle chiavi, dispositivo di recupero isolato, relay volontari, revisore.
+
+## Perché PollicinoNet e scenario messinese
+Le copie e le evidenze di recuperabilità seguono contatti e bearer diversi. Possiamo chiedere in differita quali snapshot sono recuperabili e coordinare un ripristino di prova, anche quando l'origine non è raggiungibile. Esempio: laboratorio Milazzo, cache a Rometta e Venetico, relay scolastici che portano soltanto richieste/stati autorizzati; chiavi gestite separatamente da adulti in laboratorio. Nessuna copertura presunta. DISCOVERY: handle opaco di snapshot e bisogno di verifica; EXACT: manifest cifrato, ciphertext e rapporto firmato; SEMANTIC: stato di recuperabilità con data e limiti, non prova di disponibilità futura.
+LoRa: stati e richieste minime entro budget; BLE: metadati autorizzati; Wi-Fi/Internet/SSD: ciphertext e manifest autenticati. Materiale segreto escluso da LoRa, relay degli studenti e log. Eventuali copie delle chiavi custodite separatamente mediante strumenti crittografici consolidati, sotto responsabilità autorizzata.
+
+## Contratto e regole
+SnapshotManifest(snapshot_id, cipher_hashes, authenticated_manifest_ref, key_generation_handles, dependency_refs, policy); RecoveryEvidence(snapshot_id, test_id, ciphertext_verified, key_path_tested, authorization_verified, plaintext_verified, app_check, time, authority).
+Stati separati: BYTES_VERIFIED, KEY_PATH_UNKNOWN/UNAVAILABLE, AUTHORIZATION_PENDING, DECRYPTION_VERIFIED, RESTORE_TESTED. READY soltanto per una prova specifica con tutti i prerequisiti e controllo finale; dopo scadenza, revoca, cambio di autorizzazione o perdita del custode lo stato corrente torna da verificare. Un'epoca precedente può essere necessaria per un backup legittimo; non riattivare automaticamente chiavi revocate per nuovi usi e non aggirare le politiche di cancellazione. Distinguere impossibilità temporanea, chiave distrutta e stato sconosciuto; nessun tentativo di recuperare segreti non autorizzati. Verificare integrità del plaintext su corpus noto di test senza pubblicare digest di segreti a bassa entropia.
+
+## Software subito
+6 snapshot sintetici, 3 generazioni di chiavi fittizie, tre cache e due responsabili virtuali. Usare libreria AEAD standard in ambiente isolato, non progettare crittografia nuova. Casi: ciphertext integro senza chiave, chiave errata, snapshot misto, rotazione, autorizzazione scaduta, chiave distrutta deliberatamente nella fixture, replay di evidenza di recupero, manifest alterato, perdita cache e restore valido. Confrontare criterio ingenuo basato solo sui byte con gate end-to-end. 
+**Accettazione:** nessun READY senza decrittazione autenticata, autorizzazione e verifica del contenuto/app; nessun segreto nei log o messaggi dei relay; errore esplicito e nessuna promessa di ripristino per snapshot non recuperabili. Non confondere superamento di un test passato e garanzia attuale.
+
+## Hardware
+4–5 schede LoRa, 3 PC o Raspberry Pi, due supporti di archiviazione di prova, ambiente di ripristino isolato. Un adulto prepara chiavi e corpus usa-e-getta; simulare perdita del PC scollegando una copia di prova, senza cancellare dati reali. Verificare richieste in differita e recupero completo, registrare tempi, errori e byte effettivi. Non serve hardware crittografico speciale per il primo banco; nessuna validazione di sicurezza produttiva implicita.
+
+## Privacy/sicurezza e originalità
+Backup e chiavi esclusivamente sintetici; niente registri, credenziali o dati scolastici reali; minimizzare handle e separare domini di custodia. Applicare autenticazione, accesso minimo, log senza segreti e limiti di conservazione. UC-012 tratta backup e cifratura; UC-021 soglie di consegna; UC-082 recupera identità; UC-162 closure dei dati; UC-281 prova RTO/RPO. UC-357 mette alla prova **la recuperabilità della chiave di ogni epoca richiesta da uno snapshot integro**, con gate di ripristino distinto dalla disponibilità del ciphertext. Non è un nuovo protocollo di key recovery. [NIST CSRC Glossary — Backup](https://csrc.nist.gov/glossary/term/backup) include la conservazione di informazioni sulle chiavi per il recupero; riferimento concettuale, non attestazione di conformità NIST.
