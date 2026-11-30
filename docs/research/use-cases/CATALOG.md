@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-11-29** (UC-001–UC-354 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-11-30** (UC-001–UC-357 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -714,3 +714,13 @@ Vedi [indice del 28 novembre](INDEX-2026-11-28.md) per confronto anti-duplicati,
 | [UC-354](uc-354-raiatea-pdf-hidden-layer-redaction-release-gate.md) | Raiatea: verifica del PDF oscurato prima del rilascio | bloccare residui nascosti e indicizzazione non autorizzata, legando l'approvazione all'esatto derivato |
 
 Vedi [indice del 29 novembre](INDEX-2026-11-29.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di anonimizzazione dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-11-30 — micro-lotti, associazioni sensore/postazione e recupero chiavi
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-355](uc-355-batched-independent-capsule-selective-receipts.md) | Relay: micro-lotti indipendenti con ricevute selettive | sfruttare contatti brevi senza perdere o accettare falsamente singoli oggetti dopo un esito misto |
+| [UC-356](uc-356-school-sensor-redeployment-channel-binding-evidence.md) | IoT: associazione verificata sensore-canale-postazione | sospendere attribuzioni ambigue dopo swap o sostituzione, preservando osservazioni grezze e revisioni |
+| [UC-357](uc-357-encrypted-p2p-backup-key-recoverability-gate.md) | Backup P2P: gate di recuperabilità delle chiavi per snapshot | distinguere ciphertext integro, disponibilità autorizzata delle chiavi e restore effettivamente verificato |
+
+Vedi [indice del 30 novembre](INDEX-2026-11-30.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di sicurezza dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
