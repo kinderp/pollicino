@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-11-30** (UC-001–UC-357 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-01** (UC-001–UC-360 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -724,3 +724,13 @@ Vedi [indice del 29 novembre](INDEX-2026-11-29.md) per confronto anti-duplicati,
 | [UC-357](uc-357-encrypted-p2p-backup-key-recoverability-gate.md) | Backup P2P: gate di recuperabilità delle chiavi per snapshot | distinguere ciphertext integro, disponibilità autorizzata delle chiavi e restore effettivamente verificato |
 
 Vedi [indice del 30 novembre](INDEX-2026-11-30.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di sicurezza dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-01 — memoria probabilistica dei relay, controlli IoT, errata corrige cartacea
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-358](uc-358-relay-probabilistic-seen-filter-exact-escape.md) | Relay: falsi positivi dei filtri dei visti | evitare soppressione ripetuta di eventi nuovi tramite verifica esatta e recupero entro budget |
+| [UC-359](uc-359-school-water-blank-carryover-quality-ferry.md) | IoT: campioni bianchi e trascinamento fra misure d'acqua | sospendere conclusioni da sessioni con controlli mancanti o falliti, preservando dati e revisioni |
+| [UC-360](uc-360-raiatea-printed-pack-erratum-offline-reconciliation.md) | Raiatea: correzioni di dispense cartacee già distribuite | collegare errata corrige ed edizioni fisiche senza confondere aggiornamento PDF e verifica delle copie |
+
+Vedi [indice del 1 dicembre](INDEX-2026-12-01.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o didattica dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
