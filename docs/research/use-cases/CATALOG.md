@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-01** (UC-001–UC-360 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-02** (UC-001–UC-363 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -734,3 +734,13 @@ Vedi [indice del 30 novembre](INDEX-2026-11-30.md) per confronto anti-duplicati,
 | [UC-360](uc-360-raiatea-printed-pack-erratum-offline-reconciliation.md) | Raiatea: correzioni di dispense cartacee già distribuite | collegare errata corrige ed edizioni fisiche senza confondere aggiornamento PDF e verifica delle copie |
 
 Vedi [indice del 1 dicembre](INDEX-2026-12-01.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o didattica dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-02 — carico storage dei relay, dinamica delle sonde, metriche edge AI
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-361](uc-361-relay-storage-write-overlap-service-trial.md) | Relay LoRa: scritture persistenti concorrenti | verificare servizio durante carico storage senza ACK anticipati né attribuzioni RF non osservate |
+| [UC-362](uc-362-school-temperature-probe-response-lag-evidence-ferry.md) | IoT: ritardo dinamico delle sonde di temperatura | separare transitorio fisico, campionamento e ricezione con riferimento e incertezza |
+| [UC-363](uc-363-distributed-ai-confusion-count-reconciliation-ferry.md) | Edge AI: metriche globali da matrici distribuite | ricomporre conteggi disgiunti, revisioni e denominatori senza media ingenua degli score |
+
+Vedi [indice del 2 dicembre](INDEX-2026-12-02.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o AI dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
