@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-02** (UC-001–UC-363 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-03** (UC-001–UC-366 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -744,3 +744,13 @@ Vedi [indice del 1 dicembre](INDEX-2026-12-01.md) per confronto anti-duplicati, 
 | [UC-363](uc-363-distributed-ai-confusion-count-reconciliation-ferry.md) | Edge AI: metriche globali da matrici distribuite | ricomporre conteggi disgiunti, revisioni e denominatori senza media ingenua degli score |
 
 Vedi [indice del 2 dicembre](INDEX-2026-12-02.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o AI dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-03 — feedback groupcast, restituzioni DNA e qualità del pluviometro
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-364](uc-364-groupcast-receipt-feedback-budget-trial.md) | Groupcast: feedback limitato e ricevute differite | aggregare richieste di riparazione e conservare prove individuali senza dedurre copertura dal silenzio |
+| [UC-365](uc-365-dna-offline-cross-branch-library-return-custody.md) | DNA: restituzione presso una biblioteca diversa offline | distinguere deposito fisico, chiusura del prestito e rilascio della specifica copia |
+| [UC-366](uc-366-school-rain-gauge-blockage-maintenance-window-evidence.md) | IoT: ostruzione del pluviometro e qualità retrospettiva | distinguere zero impulsi da assenza di pioggia e separare manutenzione da osservazioni ambientali |
+
+Vedi [indice del 3 dicembre](INDEX-2026-12-03.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, ambientale o di servizio dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
