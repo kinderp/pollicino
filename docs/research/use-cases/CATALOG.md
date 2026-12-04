@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-03** (UC-001–UC-366 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-04** (UC-001–UC-369 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -754,3 +754,13 @@ Vedi [indice del 2 dicembre](INDEX-2026-12-02.md) per confronto anti-duplicati, 
 | [UC-366](uc-366-school-rain-gauge-blockage-maintenance-window-evidence.md) | IoT: ostruzione del pluviometro e qualità retrospettiva | distinguere zero impulsi da assenza di pioggia e separare manutenzione da osservazioni ambientali |
 
 Vedi [indice del 3 dicembre](INDEX-2026-12-03.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, ambientale o di servizio dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-04 — costo dell'osservazione, odometria rover, inventario per unità
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-367](uc-367-relay-observation-logging-overhead-paired-trial.md) | Relay LoRa: costo del logging di osservazione | distinguere servizio osservato e overhead diagnostico con testimone indipendente |
+| [UC-368](uc-368-romeo-wheel-odometry-independent-distance-evidence.md) | Romeo/rover: odometria con riferimento indipendente | distinguere comandi, stima di distanza, misura fisica e consegna applicativa |
+| [UC-369](uc-369-drill-supply-package-unit-conversion-reconciliation.md) | DNA/protezione civile: colli e unità in esercitazione | riconciliare quantità e composizioni versionate senza doppio conteggio padre/figlio |
+
+Vedi [indice del 4 dicembre](INDEX-2026-12-04.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, robotica o di emergenza dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
