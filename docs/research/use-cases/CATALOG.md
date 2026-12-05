@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-04** (UC-001–UC-369 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-05** (UC-001–UC-372 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -764,3 +764,13 @@ Vedi [indice del 3 dicembre](INDEX-2026-12-03.md) per confronto anti-duplicati, 
 | [UC-369](uc-369-drill-supply-package-unit-conversion-reconciliation.md) | DNA/protezione civile: colli e unità in esercitazione | riconciliare quantità e composizioni versionate senza doppio conteggio padre/figlio |
 
 Vedi [indice del 4 dicembre](INDEX-2026-12-04.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, robotica o di emergenza dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-05 — confini di sessione host, aliasing e notebook riproducibili
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-370](uc-370-host-adapter-session-boundary-recovery-trial.md) | Checkpoint LoRa: recupero dopo disconnessione adapter host | separare sessioni di parsing, identità del device e custodia degli oggetti dopo riapertura |
+| [UC-371](uc-371-school-vibration-sampling-alias-evidence-ferry.md) | IoT/robotica: aliasing nel campionamento delle vibrazioni | distinguere frequenze apparenti e fisiche con profilo e riferimento indipendente |
+| [UC-372](uc-372-raiatea-notebook-clean-kernel-reexecution-gate.md) | Raiatea: notebook riproducibili da kernel pulito | distinguere output salvato da evidenza di esecuzione ordinata sulla release esatta |
+
+Vedi [indice del 5 dicembre](INDEX-2026-12-05.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di riproducibilità dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
