@@ -1,0 +1,21 @@
+# UC-374 — Relay degli studenti: tensione a riposo e sotto carico, verifica del percorso di alimentazione
+
+**Stato (6 dicembre 2026):** proposta documentale, non implementata/testata. Difficoltà media per il simulatore, medio-alta per la misura. PHY LoRa congelato, MAC, driver e firmware invariati.
+
+## Problema e attori
+Un relay portatile sembra alimentato correttamente quando è inattivo, ma durante un normale carico di elaborazione o trasmissione potrebbe subire una caduta di tensione. La lettura a riposo non basta a dimostrare la disponibilità durante il servizio. La causa potrebbe essere sorgente, cavo, connettore, regolatore o altro: un riavvio non dimostra da solo un problema elettrico. Docente, relay di prova, sorgente USB compatibile, logger indipendente, due nodi radio di riferimento, collector.
+
+## Perché PollicinoNet e scenario Messina
+Una scheda store-and-forward può aver assunto la custodia di una capsula prima di perdere alimentazione e non essere disponibile all'incontro successivo. LoRa per piccoli stati di disponibilità e ricevute, BLE per diagnostica locale se supportata, Wi-Fi/Internet e USB/trasporto fisico per serie temporali e verbali. DISCOVERY indica profilo di prova, EXACT lega tracce a sessione e configurazione, SEMANTIC espone esito con incertezza. Primo banco a Milazzo, poi verifica identica presso checkpoint autorizzati a Rometta e Venetico; studenti volontari trasportano solo schede già ammesse alla prova, senza itinerari personali. Nessuna copertura radio presunta.
+
+## Contratto e esempio didattico
+Misurare, quando tecnicamente accessibile in sicurezza, la tensione al lato sorgente e all'ingresso del dispositivo, con corrente e tempi associati. In un esempio matematico ipotetico la sorgente resta a 5,0 V mentre all'ingresso si leggono 4,6 V durante un carico di 0,4 A: la differenza di 0,4 V suggerisce una caduta lungo il percorso, ma non localizza il singolo componente e non certifica un guasto. Non usare quei numeri come limiti della scheda. Se le due letture non sono temporalmente confrontabili, classificare UNKNOWN. Campi: session_id, profilo di carico, profilo sorgente/cavo, V_source, V_input, I, timestamp e incertezza, bandwidth/sample rate, boot_epoch, eventi applicativi e qualità log. Stati SOURCE_DROP_OBSERVED, PATH_DROP_OBSERVED, BOTH_OBSERVED, NO_DETECTABLE_DROP, INCONCLUSIVE. Una relazione temporale non prova causalità del reset.
+
+## Software subito (proposto)
+Simulare 12 sessioni accoppiate: caduta lato sorgente, lato percorso, entrambe, nessuna, letture lente/incomplete e reset non elettrico. Iniettare ritardi e duplicati dei report. PASS: nessuna attribuzione certa senza due misure confrontabili e sufficienti rispetto all'incertezza, nessun reset automaticamente etichettato brownout; ricevute applicative distinte dagli eventi di alimentazione. Confrontare stima da soli campioni a riposo e da misura durante carico; metriche di classificazione solo sintetiche.
+
+## Hardware e sicurezza
+3–4 schede, due PC, alimentatore USB certificato/compatibile, cavi integri, misuratori o logger idonei e calibrati; se non si dispone di accesso non invasivo a entrambi i punti dichiarare prova non disponibile. Banco docente a bassissima tensione, solo normale carico previsto, nessuna apertura di batterie, nessun bypass di protezioni, nessuna provocazione di sovracorrente. Strumento lento non esclude transienti rapidi: riportare risoluzione e banda. Predefinire ordine delle prove, criteri di stop del produttore e carico identico; registrare osservazioni indipendenti e rispettare budget radio. Nessun dato personale, ID temporanei, log autenticati quando previsto, protezione dei dati. Non certifica autonomia, capacità residua, sicurezza elettrica o causa RF.
+
+## Distinzione e fonte
+UC-184 salva lo stato prima del brownout; UC-252 misura energia per servizio; UC-271 confronta alimentazioni e prestazioni radio; UC-289 osserva spegnimento da carico troppo basso. UC-374 isola invece la caduta elettrica sotto carico attraverso due punti di osservazione e separa disponibilità applicativa e attribuzione causale. Il principio della misura sotto carico è illustrato in https://www.batteryuniversity.com/article/bu-902-how-to-measure-internal-resistance/ (non adottare procedure di scarica su celle reali; la prova qui riguarda solo l'interfaccia USB compatibile).
