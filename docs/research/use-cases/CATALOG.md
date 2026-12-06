@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-05** (UC-001–UC-372 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-06** (UC-001–UC-375 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -774,3 +774,13 @@ Vedi [indice del 4 dicembre](INDEX-2026-12-04.md) per confronto anti-duplicati, 
 | [UC-372](uc-372-raiatea-notebook-clean-kernel-reexecution-gate.md) | Raiatea: notebook riproducibili da kernel pulito | distinguere output salvato da evidenza di esecuzione ordinata sulla release esatta |
 
 Vedi [indice del 5 dicembre](INDEX-2026-12-05.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di riproducibilità dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-06 — percorsi di restore, cadute di tensione, ricalcolo dei fogli elettronici
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-373](uc-373-p2p-restore-target-path-collision-gate.md) | Backup P2P: collisioni dei percorsi nel restore | distinguere blob integri da albero materializzabile senza sovrascritture sul target |
+| [UC-374](uc-374-relay-load-voltage-drop-source-cable-evidence.md) | Relay LoRa: caduta di tensione sotto carico | distinguere tensione a riposo, caduta lato sorgente/percorso e disponibilità del servizio |
+| [UC-375](uc-375-raiatea-offline-spreadsheet-recalculation-dependency-gate.md) | Raiatea: ricalcolo offline dei fogli elettronici | verificare formule e dipendenze esatte senza promuovere valori cached o link non autorizzati |
+
+Vedi [indice del 6 dicembre](INDEX-2026-12-06.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, elettrica o di recuperabilità dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
