@@ -1,0 +1,21 @@
+# UC-375 — Raiatea: fogli di calcolo offline, formule e dipendenze esterne verificabili
+
+**Stato (6 dicembre 2026):** proposta documentale, non implementata/testata. Difficoltà media–medio-alta. PHY LoRa congelato, MAC, driver e firmware invariati.
+
+## Problema e attori
+Tre scuole collaborano su un foglio di calcolo con misure IoT e grafici. Il file ricevuto è integro e mostra un totale, ma una formula dipende da un altro documento non disponibile o il risultato visualizzato è quello memorizzato prima dell'ultimo aggiornamento. Il foglio non va dichiarato pronto per la lezione soltanto perché si apre. Docente autore, revisore, Raiatea, worker isolati, cache e relay degli studenti.
+
+## Perché PollicinoNet e scenario Messina
+Milazzo prepara un foglio sintetico sui consumi di un circuito didattico; Rometta genera dati di prova; Venetico verifica il foglio in un ambiente isolato. I relay portano piccoli ticket per recuperare soltanto la versione mancante e riportano esiti senza centralizzare dati privati. DISCOVERY: riferimento di release e richiesta di dipendenza; EXACT: documento, input, profilo motore e report; SEMANTIC: stato di revisione. LoRa per stati e riferimenti compatti; BLE per manifest piccoli; Wi-Fi/Internet/SSD/USB/trasporto fisico per file e dati. Nessuna copertura intercomunale presunta.
+
+## Contratto proposto
+Esempio ipotetico: tabella esterna contiene valori 10 e 20 nella versione precedente (somma 30), poi 10 e 25 (somma 35). Il file può mostrare ancora 30. Non è lecito sostituire automaticamente la dipendenza dichiarata con la più recente; una nuova release deve indicare esattamente quella attesa. SpreadsheetRelease={workbook_hash,expected_dependency_manifest_hash,engine_profile,locale,date_system,calculation_policy,assertions_hash}; ReviewEvidence={release_hash,resolved_inputs,calculation_mode,external_links_blocked,engine_version,cell_results,assertions,report_hash}. Stati CACHED_ONLY, MISSING_DEPENDENCY, UNAPPROVED_LINK, UNSUPPORTED_FORMULA, RECALC_FAILED, VERIFIED_FOR_PROFILE, REVIEW_REQUIRED. Verificare celle chiave con risultati attesi indipendenti e tolleranze predefinite, non il solo hash del file ricalcolato. Formule volatili/tempo casuale devono essere fissate o escluse dalle assert deterministiche. Conservare il file originale e il derivato; nessun PASS universale tra motori/versioni.
+
+## Software subito (proposto)
+12 fogli toy XLSX/ODS: formule corrette, cache obsoleta, dipendenza assente, dipendenza con hash diverso, errore di formula, data/locale ambigui, formula non supportata e link non autorizzato. Simulare manifest e ticket consegnati fuori ordine/duplicati. In ambiente separato e senza rete, macro e aggiornamenti esterni automatici disabilitati; usare solo copie di input esplicitamente autorizzate e ricalcolo completo con un motore fissato. Se non è possibile risolvere in sicurezza una dipendenza locale, mantenere stato non verificato. PASS: nessun valore cached promosso a risultato ricalcolato; nessun collegamento inatteso aperto; ogni esito riferito alla release, input e profilo esatti. Metriche: errori noti rilevati, dipendenze recuperate, stati irrisolti, byte controllo/contenuti.
+
+## Hardware, privacy e limiti
+3–4 schede, due PC con LibreOffice Calc o motore dichiarato, rete isolata, dati artificiali. Trasferire ticket e manifest su contatti distinti, file via bearer capiente, ripetere il ricalcolo su secondo host. Nessun voto, dato scolastico personale, macro o link esterno attivo; percorsi e nomi dei file riservati non pubblicati, parser con quote, revisione docente prima dell'indicizzazione. Nessun test né equivalenza fra Excel e Calc dimostrata.
+
+## Distinzione e fonti
+UC-229 verifica la prontezza del pacchetto didattico; UC-372 lo stato nascosto del kernel di notebook Python; UC-120 l'invalidazione dei derivati. UC-375 è specifico del grafo di dipendenze e della cache delle formule nei fogli elettronici, con profilo di calcolo esplicito, non una generica riesecuzione del codice. LibreOffice documenta la cache e le opzioni di ricalcolo al caricamento: https://help.libreoffice.org/latest/en-GB/text/shared/optionen/01060900.html ; ricalcolo completo: https://help.libreoffice.org/latest/en-US/text/scalc/01/recalculate_hard.html ; collegamenti esterni: https://help.libreoffice.org/latest/en-GB/text/scalc/01/04090000.html .
