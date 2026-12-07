@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-06** (UC-001–UC-375 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-07** (UC-001–UC-378 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -784,3 +784,13 @@ Vedi [indice del 5 dicembre](INDEX-2026-12-05.md) per confronto anti-duplicati, 
 | [UC-375](uc-375-raiatea-offline-spreadsheet-recalculation-dependency-gate.md) | Raiatea: ricalcolo offline dei fogli elettronici | verificare formule e dipendenze esatte senza promuovere valori cached o link non autorizzati |
 
 Vedi [indice del 6 dicembre](INDEX-2026-12-06.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, elettrica o di recuperabilità dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-07 — calendari trasporti, lotti dei kit, punto di rugiada
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-376](uc-376-offline-transit-service-calendar-exception-ferry.md) | Trasporti offline: calendari ed eccezioni datate | materializzare una revisione coerente degli orari programmati senza inventare disponibilità reale |
+| [UC-377](uc-377-dna-assembled-kit-component-lot-impact-ferry.md) | DNA/DNATrace: lotti e composizione dei kit | risalire ai kit potenzialmente interessati da un lotto, distinguendo montaggio corrente, storico e ignoto |
+| [UC-378](uc-378-school-surface-dew-point-condensation-evidence-ferry.md) | IoT: punto di rugiada e superfici | combinare misure compatibili e incertezza senza dedurre condensa dalla sola umidità |
+
+Vedi [indice del 7 dicembre](INDEX-2026-12-07.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, di servizio o metrologica dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
