@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-07** (UC-001–UC-378 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-08** (UC-001–UC-381 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -794,3 +794,13 @@ Vedi [indice del 6 dicembre](INDEX-2026-12-06.md) per confronto anti-duplicati, 
 | [UC-378](uc-378-school-surface-dew-point-condensation-evidence-ferry.md) | IoT: punto di rugiada e superfici | combinare misure compatibili e incertezza senza dedurre condensa dalla sola umidità |
 
 Vedi [indice del 7 dicembre](INDEX-2026-12-07.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, di servizio o metrologica dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-08 — spazio di ricostruzione, autoriscaldamento e split per oggetto
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-379](uc-379-reconstruction-peak-storage-admission-gate.md) | Ricostruzione EXACT: spazio temporaneo | ammettere delta e restore in base al picco locale, preservando la base fino al commit |
+| [UC-380](uc-380-school-sensor-electronics-self-heating-paired-evidence.md) | IoT: autoriscaldamento dell'elettronica | distinguere variazioni ambientali da effetti del carico del logger con riferimento indipendente |
+| [UC-381](uc-381-distributed-ai-physical-source-group-split-gate.md) | Dataset AI: split per oggetto fisico | evitare condivisione di gruppi correlati fra training e valutazione nonostante file e sedi differenti |
+
+Vedi [indice dell'8 dicembre](INDEX-2026-12-08.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o AI dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
