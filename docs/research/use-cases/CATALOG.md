@@ -812,5 +812,10 @@ Vedi [indice dell'8 dicembre](INDEX-2026-12-08.md) per confronto anti-duplicati,
 | [UC-382](uc-382-dna-offline-bounded-allocation-rights-ferry.md) | DNA: quote di assegnazione offline | conservare il limite globale delle concessioni mediante diritti locali trasferibili senza doppio accredito |
 | [UC-383](uc-383-school-water-level-vertical-datum-revision-ferry.md) | IoT: livelli idrici e riferimenti verticali | confrontare letture rispetto a uno zero comune verificato, con epoche e incertezze |
 | [UC-384](uc-384-p2p-sparse-file-logical-byte-reconstruction-ferry.md) | Backup P2P: ricostruzione di file sparse | rappresentare regioni zero note, distinguere integrità logica, allocazione e chunk mancanti |
+| [UC-385](uc-385-p2p-live-source-consistent-capture-gate.md) | Backup P2P: cattura coerente di sorgenti attive | distinguere byte integri da catture coerenti durante scritture concorrenti |
+| [UC-386](uc-386-school-calibration-as-found-impact-review-ferry.md) | IoT/DNA: revisione dopo verifica fuori tolleranza | delimitare impatto storico e derivati senza applicare retroattivamente lo scostamento odierno |
+| [UC-387](uc-387-edge-ai-detection-coordinate-transform-evidence-ferry.md) | Edge AI/Romeo: coordinate dei rilevamenti e letterbox | riportare box candidati al frame originale con trasformazione verificata, senza misure fisiche |
 
 Vedi [indice del 9 dicembre](INDEX-2026-12-09.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di ripristino dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+Vedi [indice del 10 dicembre](INDEX-2026-12-10.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
