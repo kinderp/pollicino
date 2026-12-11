@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-09** (UC-001–UC-384 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-11** (UC-001–UC-390 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -819,3 +819,13 @@ Vedi [indice dell'8 dicembre](INDEX-2026-12-08.md) per confronto anti-duplicati,
 Vedi [indice del 9 dicembre](INDEX-2026-12-09.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna prestazione radio, metrologica o di ripristino dichiarata; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
 
 Vedi [indice del 10 dicembre](INDEX-2026-12-10.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-11 — code aggregate, bagnatura fogliare e hard link
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-388](uc-388-school-open-day-aggregate-queue-evidence-ferry.md) | Open day: code aggregate offline | distinguere conteggio verificato, incompleto e obsoleto senza tracciare visitatori o promettere attese |
+| [UC-389](uc-389-school-leaf-wetness-exposure-threshold-evidence-ferry.md) | IoT: bagnatura fogliare, esposizione e soglia | confrontare durata classificata, copertura e profili sensore senza dedurre rischio fitopatologico |
+| [UC-390](uc-390-p2p-restore-hardlink-identity-graph-gate.md) | Backup P2P: identità e hard link | preservare gruppi di nomi dello stesso oggetto senza fondere file indipendenti di contenuto identico |
+
+Vedi [indice dell'11 dicembre](INDEX-2026-12-11.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
