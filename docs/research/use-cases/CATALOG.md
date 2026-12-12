@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-11** (UC-001–UC-390 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-12** (UC-001–UC-393 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -829,3 +829,13 @@ Vedi [indice del 10 dicembre](INDEX-2026-12-10.md) per confronto anti-duplicati,
 | [UC-390](uc-390-p2p-restore-hardlink-identity-graph-gate.md) | Backup P2P: identità e hard link | preservare gruppi di nomi dello stesso oggetto senza fondere file indipendenti di contenuto identico |
 
 Vedi [indice dell'11 dicembre](INDEX-2026-12-11.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-12 — timeout locali, prezzi unitari e umidità del suolo
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-391](uc-391-relay-monotonic-counter-wrap-timeout-trial.md) | Relay: timeout al wrap del timer locale | distinguere attesa, scadenza locale e tempo ignoto senza perdere custodia |
+| [UC-392](uc-392-dna-offline-unit-price-comparability-ferry.md) | DNA: confronto offline delle offerte per unità | normalizzare quantità e costi confrontabili senza presumere attualità o disponibilità |
+| [UC-393](uc-393-school-soil-moisture-mass-volume-basis-evidence-ferry.md) | IoT: umidità del suolo per massa o volume | legare conversione e comparabilità a densità, metodo e riferimento validi |
+
+Vedi [indice del 12 dicembre](INDEX-2026-12-12.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
