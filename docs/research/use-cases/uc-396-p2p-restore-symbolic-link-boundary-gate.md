@@ -1,0 +1,24 @@
+# UC-396 — Backup P2P: collegamenti simbolici e confini di ripristino
+
+**Stato (13 dicembre 2026):** proposta documentale, non implementata né testata. Difficoltà medio-alta. PHY LoRa congelato, MAC, firmware e driver invariati.
+
+## Problema e attori
+Un progetto didattico Linux contiene una cartella di dispense e un collegamento simbolico che punta al file corrente. Un symlink è un oggetto contenente un percorso, non un secondo nome dello stesso inode (hard link). Copiarne il bersaglio anziché preservare il collegamento cambia il comportamento; seguire un link che punta fuori dall'archivio può invece leggere o scrivere dati non autorizzati. Un hash corretto non prova che l'albero sia ripristinabile in sicurezza.
+Attori: laboratorio sorgente, cache autorizzate, host destinatario, verificatore e relay volontari. Milazzo genera un progetto sintetico, Venetico e Rometta custodiscono oggetti; gli studenti portano richieste e stati senza conoscere il contenuto privato.
+
+## PollicinoNet e bearer
+DISCOVERY per ID opachi di snapshot e stato del profilo; EXACT per manifest e blob byte-per-byte, incluso il testo esatto del symlink come oggetto distinto; SEMANTIC per spiegare blocchi e differenze. LoRa per richieste e ricevute compatte; BLE per piccoli manifest; Wi-Fi/Internet/SSD/trasporto fisico per dati grandi. Nessuna modifica al contratto EXACT o alla politica corrente di restore.
+
+## Profilo sperimentale proposto (non modifica del contratto corrente)
+Default: nessuna materializzazione di symlink non approvata. Su profilo POSIX di laboratorio isolato, inventariare con operazioni che non seguono il link (lstat/readlink), conservare tipo, percorso e testo del target; non leggere automaticamente il bersaglio. Preflight su grafo completo e destinazione: consentire solo riferimenti relativi interni che si risolvono in oggetti del manifest senza cicli e senza attraversare confini; bloccare assoluti, traversal esterno, target ignoti, cicli e collisioni; preservare eventuali link pendenti come metadati non materializzati. Nessun percorso di voce può attraversare un symlink, anche se interno. Materializzare directory e file in staging nuovo, privato e senza privilegi, con accessi ancorati a directory e senza seguire link; creare gli eventuali link autorizzati per ultimi, verificare readlink e grafo senza dereferenziare. Ambiente non modificabile da altri utenti; se non garantibile sospendere. Non eseguire il contenuto recuperato. Nessun accesso al filesystem esterno, nessun link alla cache condivisa. Target Windows o profilo ignoto: solo manifest e blob verificati finché non supportato e verificato; nessun remapping silenzioso.
+Stati: EXACT_OBJECT_VERIFIED, LINK_METADATA_ONLY, TARGET_UNSAFE_OR_UNKNOWN, TREE_VERIFIED_FOR_PROFILE. Non dichiarare ripristino integrale in presenza di link bloccati. Un backup non sicuro da materializzare può comunque essere conservato come dati inerti autorizzati.
+
+## Software e criteri
+Python su directory temporanee private: 12 fixture sintetiche comprendenti link interno valido, pendente, catena, ciclo, link esterno, percorsi intermedi incompatibili e target senza supporto. Usare sentinelle fittizie all'esterno dello staging, nessun file personale. Oracle indipendente su tipo di voce e testo del link; confronto GNU tar con impostazioni sicure e profilo dichiarato (non testare su file reali). Zero letture/scritture fuori staging durante restore, zero target esterni acquisiti durante cattura, zero false dichiarazioni di albero completo, identità esatta dei link interni ammessi. Test di crash prima e dopo creazione link e rifiuto di manifest alterato. Misurare separatamente byte e tempo, non inferire vantaggi.
+Hardware futuro: 3–4 schede e due PC/Raspberry Pi, volumi di prova isolati e due cache; richieste di recupero via LoRa, payload via Wi-Fi/USB; misurare ricevute e durata effettiva del recupero. Nessuna prova fisica necessaria per verificare la semantica POSIX locale.
+
+## Privacy e sicurezza
+Usare solo file sintetici; i percorsi possono contenere nomi, home e struttura privata, quindi non trasmetterli in beacon pubblici. Manifest autorizzati, quote, limiti di profondità e lunghezza, nessun segreto, nessun ripristino con privilegi, nessuna esecuzione automatica. Autenticazione distinta dalla verifica dell'hash.
+
+## Anti-duplicati e riferimento
+UC-162 chiude dipendenze del restore; UC-373 blocca percorsi incompatibili e link non autorizzati; UC-390 preserva hard link; UC-385 cattura sorgenti coerenti; UC-384 gestisce buchi. Qui si studia un futuro profilo esplicito, conservativo e verificabile per i symlink, senza allentare il divieto corrente. Riferimento: https://www.gnu.org/software/tar/manual/html_node/dereference.html (differenza fra archiviare il link e il suo bersaglio). Nessuna prova eseguita.
