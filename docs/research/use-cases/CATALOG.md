@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-12** (UC-001–UC-393 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-13** (UC-001–UC-396 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -839,3 +839,13 @@ Vedi [indice dell'11 dicembre](INDEX-2026-12-11.md) per confronto anti-duplicati
 | [UC-393](uc-393-school-soil-moisture-mass-volume-basis-evidence-ferry.md) | IoT: umidità del suolo per massa o volume | legare conversione e comparabilità a densità, metodo e riferimento validi |
 
 Vedi [indice del 12 dicembre](INDEX-2026-12-12.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-13 — liste d'attesa, raffiche e symlink
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-394](uc-394-dna-offline-waitlist-cancellation-promotion-ferry.md) | DNA: lista d'attesa e riassegnazione offline | distinguere rinuncia, offerta temporanea e conferma senza doppia promozione |
+| [UC-395](uc-395-school-wind-gust-cross-window-summary-ferry.md) | IoT: raffiche al confine fra segmenti | conservare bordi e qualità per ricomporre finestre mobili senza inventare campioni |
+| [UC-396](uc-396-p2p-restore-symbolic-link-boundary-gate.md) | Backup P2P: symlink e confini di ripristino | conservare il riferimento senza seguire bersagli non autorizzati |
+
+Vedi [indice del 13 dicembre](INDEX-2026-12-13.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
