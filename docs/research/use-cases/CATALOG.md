@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-13** (UC-001–UC-396 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-14** (UC-001–UC-399 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -849,3 +849,13 @@ Vedi [indice del 12 dicembre](INDEX-2026-12-12.md) per confronto anti-duplicati,
 | [UC-396](uc-396-p2p-restore-symbolic-link-boundary-gate.md) | Backup P2P: symlink e confini di ripristino | conservare il riferimento senza seguire bersagli non autorizzati |
 
 Vedi [indice del 13 dicembre](INDEX-2026-12-13.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-14 — griglie cartacee, medie temporali e pari merito top-k
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-397](uc-397-drill-printed-map-grid-reference-revision-gate.md) | Esercitazioni: coordinate di griglia e revisione della mappa | interpretare una cella soltanto nel profilo cartografico verificato |
+| [UC-398](uc-398-school-irregular-sampling-time-weighted-summary-ferry.md) | IoT: medie temporali con campionamento irregolare | ricomporre integrale e durata valida senza inventare intervalli mancanti |
+| [UC-399](uc-399-edge-ai-topk-tie-policy-evaluation-ferry.md) | Edge AI: pari merito alla soglia top-k | rendere confrontabili i conteggi mediante una policy di spareggio esplicita |
+
+Vedi [indice del 14 dicembre](INDEX-2026-12-14.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
