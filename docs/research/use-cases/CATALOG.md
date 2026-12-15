@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-14** (UC-001–UC-399 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-15** (UC-001–UC-402 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -859,3 +859,13 @@ Vedi [indice del 13 dicembre](INDEX-2026-12-13.md) per confronto anti-duplicati,
 | [UC-399](uc-399-edge-ai-topk-tie-policy-evaluation-ferry.md) | Edge AI: pari merito alla soglia top-k | rendere confrontabili i conteggi mediante una policy di spareggio esplicita |
 
 Vedi [indice del 14 dicembre](INDEX-2026-12-14.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito, nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-15 — soglie collettive, vento apparente e tile AI
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-400](uc-400-dna-offline-collective-order-threshold-ferry.md) | DNA: domanda collettiva a soglia minima | aggregare impegni revocabili fra sedi e distinguere candidato da decisione autorizzata |
+| [UC-401](uc-401-romeo-mobile-apparent-wind-motion-correction-ferry.md) | Romeo/IoT: vento apparente e moto della piattaforma | correggere vettori con riferimento, velocità e allineamento validi |
+| [UC-402](uc-402-edge-ai-overlapping-tile-detection-reconciliation-ferry.md) | Edge AI/Raiatea: riconciliazione di tile sovrapposti | riconciliare predizioni sullo stesso frame senza doppi conteggi né falsi round completi |
+
+Vedi [indice del 15 dicembre](INDEX-2026-12-15.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
