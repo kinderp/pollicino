@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-15** (UC-001–UC-402 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-16** (UC-001–UC-405 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -869,3 +869,13 @@ Vedi [indice del 14 dicembre](INDEX-2026-12-14.md) per confronto anti-duplicati,
 | [UC-402](uc-402-edge-ai-overlapping-tile-detection-reconciliation-ferry.md) | Edge AI/Raiatea: riconciliazione di tile sovrapposti | riconciliare predizioni sullo stesso frame senza doppi conteggi né falsi round completi |
 
 Vedi [indice del 15 dicembre](INDEX-2026-12-15.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, driver o firmware.
+
+## Additions 2026-12-16 — fasce condivise, autorizzazioni di restore e tensori AI
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-403](uc-403-dna-offline-lab-bundle-timeslot-admission-ferry.md) | DNA: prenotazione congiunta laboratorio e strumenti | verificare durata e disponibilità comune, confermare tutte le risorse o nessuna |
+| [UC-404](uc-404-p2p-restore-principal-acl-mapping-gate.md) | Backup P2P: mapping identità e ACL | distinguere byte integri da autorizzazioni effettive verificate sul target |
+| [UC-405](uc-405-edge-ai-preprocessing-golden-tensor-admission-ferry.md) | Edge AI: sonde golden del tensore di ingresso | verificare preprocessing numerico prima dell'ammissione alla valutazione |
+
+Vedi [indice del 16 dicembre](INDEX-2026-12-16.md) per anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
