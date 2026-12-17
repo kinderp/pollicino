@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-16** (UC-001–UC-405 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-17** (UC-001–UC-408 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -879,3 +879,13 @@ Vedi [indice del 15 dicembre](INDEX-2026-12-15.md) per confronto anti-duplicati,
 | [UC-405](uc-405-edge-ai-preprocessing-golden-tensor-admission-ferry.md) | Edge AI: sonde golden del tensore di ingresso | verificare preprocessing numerico prima dell'ammissione alla valutazione |
 
 Vedi [indice del 16 dicembre](INDEX-2026-12-16.md) per anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-17 — oggetti smarriti, istogrammi e quiz offline
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-406](uc-406-dna-untagged-lost-property-private-claim-ferry.md) | DNA: oggetti smarriti senza tag e verifica riservata | abbinare annunci minimali e richieste senza trasformare il match in proprietà o doppio rilascio |
+| [UC-407](uc-407-school-mergeable-histogram-quantile-bounds-ferry.md) | IoT: istogrammi e percentili ricomponibili | sommare conteggi compatibili e dichiarare limiti del quantile senza inventare misure raw |
+| [UC-408](uc-408-raiatea-offline-quiz-choice-identity-permutation-gate.md) | Raiatea: identità delle opzioni nei quiz offline | legare risposte, permutazioni e chiavi alla versione esatta della domanda |
+
+Vedi [indice del 17 dicembre](INDEX-2026-12-17.md) per anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
