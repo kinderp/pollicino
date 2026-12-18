@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-17** (UC-001–UC-408 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-18** (UC-001–UC-411 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -889,3 +889,13 @@ Vedi [indice del 16 dicembre](INDEX-2026-12-16.md) per anti-duplicati, attori, b
 | [UC-408](uc-408-raiatea-offline-quiz-choice-identity-permutation-gate.md) | Raiatea: identità delle opzioni nei quiz offline | legare risposte, permutazioni e chiavi alla versione esatta della domanda |
 
 Vedi [indice del 17 dicembre](INDEX-2026-12-17.md) per anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-18 — revisioni ingredienti, covarianza e precisione temporale
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-409](uc-409-dna-offline-menu-ingredient-revision-gate.md) | DNA/Raiatea: ingredienti e sostituzioni di un menù offline | associare dichiarazioni revisionate al prodotto e alla scheda fisica verificata, senza inferire sicurezza alimentare |
+| [UC-410](uc-410-school-paired-covariance-merge-ferry.md) | IoT: covarianza ricomponibile di coppie di misure | conservare momenti incrociati e denominatori per ricomporre statistiche bivariate su coppie valide |
+| [UC-411](uc-411-p2p-restore-timestamp-precision-sync-gate.md) | Backup P2P: granularità temporale e sincronizzazione post-restore | non confondere size/mtime con identità dei contenuti o precisione temporale verificata |
+
+Vedi [indice del 18 dicembre](INDEX-2026-12-18.md) per anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
