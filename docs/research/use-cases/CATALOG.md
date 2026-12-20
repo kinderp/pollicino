@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-19** (UC-001–UC-414 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-20** (UC-001–UC-417 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -909,3 +909,13 @@ Vedi [indice del 18 dicembre](INDEX-2026-12-18.md) per anti-duplicati, attori, b
 | [UC-414](uc-414-raiatea-offline-printed-pack-collation-completeness-gate.md) | Raiatea: completezza e ordinamento delle dispense stampate | individuare pagine mancanti, duplicate o fuori ordine e verificare la copia fisica |
 
 Vedi [indice del 19 dicembre](INDEX-2026-12-19.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-20 — degraded storage, material offcuts and distributed ROC-AUC
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-415](uc-415-student-relay-read-only-storage-degraded-service-trial.md) | Relay: servizio degradato con memoria in sola lettura | recuperare oggetti verificati senza promettere nuova custodia quando la persistenza fallisce |
+| [UC-416](uc-416-dna-offline-material-offcut-cut-plan-ferry.md) | DNA: riuso degli sfridi e piani di taglio offline | verificare lunghezze per pezzo, perdite, riserve e nuovi residui fisici |
+| [UC-417](uc-417-edge-ai-distributed-score-histogram-roc-auc-ferry.md) | Edge AI: ROC-AUC da conteggi distribuiti di punteggi | ricostruire confronti fra classi e sedi per score discreti o delimitare il risultato per fasce |
+
+Vedi [indice del 20 dicembre](INDEX-2026-12-20.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
