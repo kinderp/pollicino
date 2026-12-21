@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-20** (UC-001–UC-417 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-21** (UC-001–UC-420 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -919,3 +919,13 @@ Vedi [indice del 19 dicembre](INDEX-2026-12-19.md) per confronto anti-duplicati,
 | [UC-417](uc-417-edge-ai-distributed-score-histogram-roc-auc-ferry.md) | Edge AI: ROC-AUC da conteggi distribuiti di punteggi | ricostruire confronti fra classi e sedi per score discreti o delimitare il risultato per fasce |
 
 Vedi [indice del 20 dicembre](INDEX-2026-12-20.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-21 — stratified delivery, donated computers and threshold runs
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-418](uc-418-school-stratified-relay-delivery-comparison-ferry.md) | Rete scolastica: confronti stratificati di consegna | evitare inversioni da composizione diversa delle condizioni, con denominatori e pesi comuni |
+| [UC-419](uc-419-dna-offline-donated-computer-media-release-gate.md) | DNA/DNATrace: donazione PC e rilascio dei supporti | subordinare la consegna al controllo autorizzato dell'inventario dei supporti e della revisione |
+| [UC-420](uc-420-school-longest-threshold-excursion-merge-ferry.md) | IoT: massimo superamento consecutivo di soglia | ricomporre prefissi/suffissi e limiti del massimo run con campioni ignoti |
+
+Vedi [indice del 21 dicembre](INDEX-2026-12-21.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
