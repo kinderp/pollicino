@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-21** (UC-001–UC-420 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-22** (UC-001–UC-423 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -929,3 +929,14 @@ Vedi [indice del 20 dicembre](INDEX-2026-12-20.md) per confronto anti-duplicati,
 | [UC-420](uc-420-school-longest-threshold-excursion-merge-ferry.md) | IoT: massimo superamento consecutivo di soglia | ricomporre prefissi/suffissi e limiti del massimo run con campioni ignoti |
 
 Vedi [indice del 21 dicembre](INDEX-2026-12-21.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-22 — transit stop sequence, thermal accumulation and offline rendering
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-421](uc-421-offline-transit-repeated-stop-sequence-gate.md) | Trasporti offline: fermate ripetute e sequenza | distinguere passaggi della stessa fermata, ordine e vincoli di salita/discesa |
+| [UC-422](uc-422-school-thermal-degree-accumulation-profile-ferry.md) | IoT: accumulo termico sopra soglia | ricomporre integrale positivo o GDD giornaliero senza confondere metodi, soglie e lacune |
+| [UC-423](uc-423-raiatea-offline-font-glyph-rendering-readiness-gate.md) | Raiatea: font e leggibilità HTML offline | recuperare dipendenze autorizzate e verificare rendering locale senza confondere integrità e fruibilità |
+|---|---|---|
+
+Vedi [indice del 22 dicembre](INDEX-2026-12-22.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
