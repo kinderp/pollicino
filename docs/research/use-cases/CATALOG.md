@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-22** (UC-001–UC-423 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-23** (UC-001–UC-426 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -940,3 +940,13 @@ Vedi [indice del 21 dicembre](INDEX-2026-12-21.md) per confronto anti-duplicati,
 |---|---|---|
 
 Vedi [indice del 22 dicembre](INDEX-2026-12-22.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-23 — volunteer role matching, nonlinear volume and paired model correctness
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-424](uc-424-dna-offline-volunteer-role-coverage-matching-ferry.md) | DNA: copertura simultanea dei ruoli | matching di candidati alternativi senza doppia assegnazione |
+| [UC-425](uc-425-school-tank-nonlinear-volume-summary-ferry.md) | IoT: volumi e geometrie non lineari | convertire prima di aggregare e legare riepiloghi a curve valide |
+| [UC-426](uc-426-edge-ai-paired-model-correctness-contingency-ferry.md) | Edge AI: confronto appaiato di due modelli | ricomporre le quattro celle di correttezza congiunta su campioni comuni |
+
+Vedi [indice del 23 dicembre](INDEX-2026-12-23.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
