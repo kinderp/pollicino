@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-23** (UC-001–UC-426 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-24** (UC-001–UC-429 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -950,3 +950,13 @@ Vedi [indice del 22 dicembre](INDEX-2026-12-22.md) per confronto anti-duplicati,
 | [UC-426](uc-426-edge-ai-paired-model-correctness-contingency-ferry.md) | Edge AI: confronto appaiato di due modelli | ricomporre le quattro celle di correttezza congiunta su campioni comuni |
 
 Vedi [indice del 23 dicembre](INDEX-2026-12-23.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-24 — route evidence bounds, adjacent state transitions and dependency conflicts
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-427](uc-427-drill-accessible-route-graph-evidence-bounds.md) | Protezione civile: percorsi accessibili con evidenza incompleta | distinguere percorso verificato nel modello, percorso possibile e assenza di percorso nel grafo dichiarato |
+| [UC-428](uc-428-school-adjacent-state-transition-matrix-merge-ferry.md) | IoT/Romeo: matrice delle transizioni ricomponibile | contare cambi di stato anche ai confini dei blocchi senza inventare transizioni nei buchi |
+| [UC-429](uc-429-raiatea-offline-dependency-conflict-resolution-ferry.md) | Raiatea/P2P: conflitti fra dipendenze offline | trovare una combinazione coerente di versioni o spiegare incompatibilità e cataloghi incompleti |
+
+Vedi [indice del 24 dicembre](INDEX-2026-12-24.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
