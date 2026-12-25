@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-24** (UC-001–UC-429 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-25** (UC-001–UC-432 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -960,3 +960,13 @@ Vedi [indice del 23 dicembre](INDEX-2026-12-23.md) per confronto anti-duplicati,
 | [UC-429](uc-429-raiatea-offline-dependency-conflict-resolution-ferry.md) | Raiatea/P2P: conflitti fra dipendenze offline | trovare una combinazione coerente di versioni o spiegare incompatibilità e cataloghi incompleti |
 
 Vedi [indice del 24 dicembre](INDEX-2026-12-24.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-25 — temporal shared capacity, lagged autocorrelation and physical workshop precedence
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-430](uc-430-school-temporal-shared-capacity-cut-trial.md) | Rete scolastica: capacità condivisa e taglio minimo temporale | delimitare il numero di chunk unici trasferibili entro scadenza, non solo la raggiungibilità |
+| [UC-431](uc-431-school-lag-autocorrelation-boundary-summary-ferry.md) | IoT/Romeo: autocorrelazione ricomponibile | preservare prodotti a ritardi prefissati attraverso confini di blocchi |
+| [UC-432](uc-432-dna-offline-cross-school-physical-workshop-precedence-ferry.md) | DNA: catena di lavorazioni fisiche offline | pianificare fasi in ordine con risorse esclusive, trasporto e verifica dell'input |
+
+Vedi [indice del 25 dicembre](INDEX-2026-12-25.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
