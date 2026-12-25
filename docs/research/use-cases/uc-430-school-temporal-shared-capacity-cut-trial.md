@@ -1,0 +1,28 @@
+# UC-430 — Rete scolastica: capacità condivisa dei contatti e taglio minimo temporale
+
+**Stato (25 dicembre 2026):** proposta documentale, non implementata o collaudata. Difficoltà media software, medio-alta per banco e campo. PHY LoRa congelato, MAC, firmware e driver invariati. [Indice](INDEX-2026-12-25.md) · [Catalogo](CATALOG.md).
+
+## Problema, attori e scenario Messina
+Due relay possono raggiungere lo stesso checkpoint finale, ma ciò non significa che possano consegnare tutti i contenuti richiesti. Immaginiamo 10 chunk distinti di dimensione fissa disponibili ad A; in due incontri A trasferisce al massimo 6 chunk a B e 6 a C. Entrambi possono inoltrare verso D, ma B→D e C→D permettono rispettivamente 3 e 2 chunk prima della scadenza. Anche con percorsi temporali esistenti, il massimo nel modello è 5 chunk, non 10. Un file di 10 chunk mancanti non è ricostruito; cinque chunk verificati sono soltanto progresso parziale.
+
+A: cache didattica Milazzo; B/C: relay volontari che effettuano normali spostamenti, incontri disgiunti a checkpoint autorizzati di Spadafora/Venetico; D: cache Rometta. Iniziare con ruoli virtuali o stanze del medesimo laboratorio, senza presupporre collegamenti LoRa intercomunali. Docente, orchestratore, osservatore di riferimento e 4–6 board con host. Nessuna rotta richiesta agli studenti.
+
+## Perché PollicinoNet e bearer
+I nodi possono custodire chunk in memoria persistente tra incontri (store-and-forward). LoRa porta coordinate DISCOVERY e piccoli rapporti di capacità/necessità entro budget verificato; BLE per negoziazione e piccoli trasferimenti; Wi-Fi per chunk EXACT e manifest completi, Internet opzionale in braccio separato; SD/USB o trasporto fisico gestito per grandi oggetti e log. Nessun assunto di bitrate o dimensione massima LoRa. La verifica finale del file usa il digest completo; un flusso teorico non è una ricevuta. SEMANTIC per spiegare colli di bottiglia, non per sostituire i byte.
+
+## Modello candidato
+Costruire un grafo espanso nel tempo: vertice (nodo, slot); archi di contatto diretti da slot di inizio a fine con capacità intera in unità di chunk utili distinti; archi di attesa/custodia con capacità di storage; sorgente virtuale limitata ai chunk disponibili all'inizio e destinazione entro la scadenza. Per il primo modello: un solo artefatto, chunk di pari dimensione, nessuna replica iniziale fuori sorgente, sessioni non sovrapposte per ciascun apparato, budget di storage dedicato, overhead già sottratto dalle capacità sintetiche. Non riutilizzare la capacità di una sessione come se fosse disponibile indipendentemente per due flussi; non concatenare un contatto temporalmente inverso. Se le sessioni condividono radio, energia o host, occorre un vincolo condiviso o dichiarare il modello rilassato, non sommare capacità incompatibili.
+Il massimo flusso in un grafo a capacità intere dà il massimo numero di unità trasferibili nel modello. Un taglio minimo separa origine e destinazione e identifica il limite complessivo. Il piano non garantisce incontri futuri, autenticazione, ricostruzione o consegna; se dati incompleti, esplicitare UNKNOWN o scenari condizionati. Non derivare capacità da RSSI o dalla sola durata. Registrare profilo, clock/slot, evidenza, capacità e revisioni, distinguendo stime e misure.
+
+## Prove software proposte (non eseguite)
+24 piccoli grafi sintetici con sessioni in ordine/invertite, taglio condiviso, storage insufficiente, deadline, perdita di un relay, contatto ignoto, duplicate ricevute. Confrontare max flow con enumerazione di piani su grafi piccoli e un greedy temporale che inoltra al primo contatto. Accettazione: flusso e taglio concordano nell'ipotesi dichiarata, nessun piano viola capacità/custodia/ordine/scadenza, nessun file incompleto dichiarato EXACT. Misurare chunk unici e byte di controllo, tempi CPU e stato; risultati numerici solo dopo preregistrazione e prove.
+
+## Hardware successivo
+4–6 schede e 2–4 host con oggetti sintetici a chunk verificabili; contatti disgiunti controllati, capacità osservata con ricevute applicative e tempi indipendenti, confronto con e senza un collo di bottiglia. Isolare i bearer alternativi per il braccio LoRa e rispettare budget radio esistente. Rilevare byte effettivi inclusi overhead, ritrasmissioni, occupazione memoria, ritardo e completezza; niente copertura/autonomia dedotta.
+
+## Privacy e sicurezza
+Alias di sessione/campagna, solo checkpoint pubblici autorizzati, niente GPS personale, mappe di incontri individuali o graduatorie. Controllo accessi e autenticazione dei report da validare; rate limit, limiti coda, replay/deduplica per ID di chunk e sessione. Log aggregati a conservazione breve; evidenza inconcludente se mancante. No emergenza operativa.
+
+## Distinzione e riferimenti
+[UC-173](uc-173-privacy-bounded-temporal-reachability-contact-path-query.md) verifica se esiste un percorso, [UC-188](uc-188-contact-serviceability-payload-feasibility-courier.md) misura la fattibilità del singolo contatto, [UC-128](uc-128-future-contact-capacity-reservation-transfer-appointment-courier.md) negozia capacità attesa, [UC-321](uc-321-nonoverlapping-two-hop-store-forward-acceptance-trial.md) prova la consegna su due finestre. Qui si valuta la capacità aggregata di una rete temporale a risorse limitate per un singolo artefatto, non la sola raggiungibilità.
+Riferimento matematico: [NetworkX maximum_flow](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.flow.maximum_flow.html) e [minimum_cut](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.flow.minimum_cut.html). Nessuna nuova dipendenza approvata.
