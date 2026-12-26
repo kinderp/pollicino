@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-25** (UC-001–UC-432 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-26** (UC-001–UC-435 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -970,3 +970,13 @@ Vedi [indice del 24 dicembre](INDEX-2026-12-24.md) per confronto anti-duplicati,
 | [UC-432](uc-432-dna-offline-cross-school-physical-workshop-precedence-ferry.md) | DNA: catena di lavorazioni fisiche offline | pianificare fasi in ordine con risorse esclusive, trasporto e verifica dell'input |
 
 Vedi [indice del 25 dicembre](INDEX-2026-12-25.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-26 — restricted delivery waiting, biodiversity bitmap and coherent offline release activation
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-433](uc-433-school-delivery-restricted-wait-bounds-trial.md) | Rete scolastica: attesa limitata alla scadenza | confrontare il tempo alla consegna sulla coorte completa con limiti per esiti ignoti |
+| [UC-434](uc-434-school-biodiversity-exact-richness-bitmap-ferry.md) | Biodiversità: ricchezza osservata tramite bitmap | ricomporre unioni e intersezioni esatte nel dizionario comune, comprese correzioni |
+| [UC-435](uc-435-raiatea-offline-release-atomic-activation-session-pin.md) | Raiatea/P2P: attivazione coerente delle release | mantenere sessioni e asset della stessa versione, evitando attivazioni parziali |
+
+Vedi [indice del 26 dicembre](INDEX-2026-12-26.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
