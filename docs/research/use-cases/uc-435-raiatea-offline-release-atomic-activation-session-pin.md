@@ -1,0 +1,23 @@
+# UC-435 — Raiatea/P2P: attivazione coerente delle lezioni e sessioni offline
+
+**Stato (26 dicembre 2026):** proposta documentale, non implementata né collaudata. Difficoltà medio-alta. PHY LoRa congelato, MAC, firmware e driver invariati. [Indice](INDEX-2026-12-26.md) · [Catalogo](CATALOG.md).
+
+## Problema, attori e scenario Messina
+Una lezione interattiva HTML v1 è funzionante offline. Arriva il nuovo HTML v2, ma il JavaScript e il dataset v2 si trovano ancora su altri relay. Tutti i singoli file posseduti hanno hash validi: tuttavia servire HTML v2 insieme a JavaScript v1 può produrre errori. Anche quando v2 è completa, una sessione v1 aperta può richiedere più tardi un file ancora della v1.
+Docente editore, Raiatea, cache a Milazzo, Venetico e Rometta, browser/host isolati, revisore e 4–5 board degli studenti. Materiali pubblici o sintetici, nessun voto o account reale. I relay portano revisioni e richieste fra incontri successivi; non si presume copertura radio diretta.
+
+## Perché PollicinoNet e bearer
+DISCOVERY segnala nuova release e dipendenze mancanti; EXACT recupera manifest immutabile e soli chunk mancanti, anche da diversi peer; SEMANTIC descrive stato ma non autorizza pubblicazione. LoRa per coordinate, versioni e stato breve entro budget; BLE per manifest, Wi-Fi/LAN per asset e chunk, Internet opzionale, SSD/USB e trasporto fisico per pacchetti grandi. L'atomicità qui è locale, non una transazione globale fra scuole.
+
+## Meccanismo candidato
+Manifest autorevole con release_id, elenco chiuso di asset obbligatori e loro hash, policy di validità/revoca, runtime e test minimo. Cache separate e asset content-addressed riusabili. Stati: STAGING, VERIFIED, ACTIVE, RETIRED, BLOCKED; mantenere V1 attiva mentre V2 si completa. Attivare V2 con un unico cambio durevole del puntatore locale soltanto dopo verifica di chiusura, autorizzazione e smoke test isolato. Nuove sessioni si legano alla versione attiva; le sessioni già aperte mantengono la versione precedente finché consentita. Se un asset richiesto manca, sospendere esplicitamente: mai fallback trasparente a un'altra release. Non eliminare asset ancora necessari a sessioni autorizzate. Una revoca nota prevale sulla continuità: blocco, non rollback automatico. Rollback solo a release verificata e ancora autorizzata. Se la validità non è verificabile offline, applicare la policy esplicita, senza dichiarare globalmente corrente.
+Con crash durante cambio puntatore, dopo riavvio deve essere selezionabile una sola release verificata o stato BLOCKED; usare transazione locale nel prototipo, senza presumere durabilità da semplice rename.
+
+## Prove software proposte
+24 tracce sintetiche: arrivo fuori ordine, duplicati, asset opzionali/obbligatori, sessioni concomitanti, fetch tardivo, crash prima/dopo commit, quota esaurita, revoca, rollback, revisione più vecchia, cache GC. Prototipo Python/SQLite per il puntatore e browser isolato per test funzionale. Successo: nessuna sessione usa asset di release incompatibili; nessuna attivazione incompleta o non autorizzata. Baseline sostituzione file per file; misurare errori, byte riusati e spazio di staging. Non assumere che la presenza di un service worker risolva automaticamente la coerenza applicativa.
+
+## Hardware, privacy e sicurezza
+4–5 board, due PC o Raspberry Pi, cache e browser locali in ambiente isolato. Simulare interrompendo i contatti e riavviando il processo di prova; nessun guasto distruttivo. Misurare trasferimento reale, ritardo di attivazione, spazio e sessioni completate. Manifest autenticati, controllo di licenze, sandbox per JS, nessun dato degli studenti, protezione da rollback e log minimi; requisiti da validare, non proprietà dimostrate.
+
+## Distinzione e riferimenti
+[UC-104](uc-104-exact-version-delta-artifact-ferry.md) ricostruisce un artefatto; [UC-107](uc-107-freshness-aware-offline-cache-revalidation-ferry.md) tratta freschezza; [UC-162](uc-162-selective-restore-dependency-closure-recovery-plan-courier.md) chiusura del restore; [UC-229](uc-229-minimum-viable-offline-lesson-pack-readiness.md) prontezza iniziale; [UC-281](uc-281-offline-backup-service-recovery-rto-rpo-drill.md) recupero servizio; [UC-385](uc-385-p2p-live-source-consistent-capture-gate.md) cattura coerente alla sorgente; [UC-429](uc-429-raiatea-offline-dependency-conflict-resolution-ferry.md) soluzione dei vincoli. Qui si isola il passaggio locale tra due release complete in servizio, con sessioni già aperte e GC. Riferimento: https://developer.chrome.com/docs/workbox/service-worker-lifecycle (rischio di cambio anticipato e subresource tardive). Nessun test eseguito.
