@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-26** (UC-001–UC-435 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-27** (UC-001–UC-438 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -980,3 +980,13 @@ Vedi [indice del 25 dicembre](INDEX-2026-12-25.md) per confronto anti-duplicati,
 | [UC-435](uc-435-raiatea-offline-release-atomic-activation-session-pin.md) | Raiatea/P2P: attivazione coerente delle release | mantenere sessioni e asset della stessa versione, evitando attivazioni parziali |
 
 Vedi [indice del 26 dicembre](INDEX-2026-12-26.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-27 — cross-edition assignments, hysteresis summaries and selective AI evaluation
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-436](uc-436-raiatea-dna-cross-edition-assignment-anchor-ferry.md) | DNA/Raiatea: esercizi fra edizioni di libri riutilizzati | mappare compiti concreti su edizioni diverse con revisione didattica e copertura delle ancore |
+| [UC-437](uc-437-school-hysteresis-state-transducer-summary-ferry.md) | IoT/Romeo: isteresi ricomponibile | comporre stato e conteggio dei cambi condizionati allo stato iniziale anche con lacune |
+| [UC-438](uc-438-edge-ai-distributed-selective-risk-coverage-ferry.md) | Edge AI: curva rischio/copertura distribuita | ricostruire il compromesso tra astensione ed errore per soglie prefissate e label tardive |
+
+Vedi [indice del 27 dicembre](INDEX-2026-12-27.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
