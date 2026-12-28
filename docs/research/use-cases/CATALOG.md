@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-27** (UC-001–UC-438 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-28** (UC-001–UC-441 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -990,3 +990,13 @@ Vedi [indice del 26 dicembre](INDEX-2026-12-26.md) per confronto anti-duplicati,
 | [UC-438](uc-438-edge-ai-distributed-selective-risk-coverage-ferry.md) | Edge AI: curva rischio/copertura distribuita | ricostruire il compromesso tra astensione ed errore per soglie prefissate e label tardive |
 
 Vedi [indice del 27 dicembre](INDEX-2026-12-27.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-28 — rain-rate calibration, loan-kit consumption and multilabel evaluation
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-439](uc-439-school-rain-gauge-rate-dependent-calibration-ferry.md) | IoT: calibrazione pluviometrica dipendente dal flusso | ricomporre conteggi per regime con profilo e incertezza, senza inventare intensità |
+| [UC-440](uc-440-dna-offline-loan-kit-consumable-return-reconciliation.md) | DNA/DNATrace: prestiti con parti consumabili | riconciliare consumo, restituzione e prontezza del prossimo kit |
+| [UC-441](uc-441-edge-ai-multilabel-sample-exact-match-summary-ferry.md) | Edge AI: errori multilabel per campione | ricostruire subset accuracy e Hamming loss senza trasferire predizioni individuali |
+
+Vedi [indice del 28 dicembre](INDEX-2026-12-28.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
