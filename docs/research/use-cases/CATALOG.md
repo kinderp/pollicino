@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-28** (UC-001–UC-441 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-29** (UC-001–UC-444 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -1000,3 +1000,13 @@ Vedi [indice del 27 dicembre](INDEX-2026-12-27.md) per confronto anti-duplicati,
 | [UC-441](uc-441-edge-ai-multilabel-sample-exact-match-summary-ferry.md) | Edge AI: errori multilabel per campione | ricostruire subset accuracy e Hamming loss senza trasferire predizioni individuali |
 
 Vedi [indice del 28 dicembre](INDEX-2026-12-28.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-29 — checkpoint outage resilience, directional energy and metamorphic AI tests
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-442](uc-442-school-temporal-checkpoint-outage-resilience-trial.md) | Rete scolastica: resilienza alla perdita di checkpoint | confrontare raggiungibilità temporale con e senza un ruolo relay, su destinatari e scadenza fissi |
+| [UC-443](uc-443-school-bidirectional-energy-register-summary-ferry.md) | IoT: registri energetici bidirezionali | conservare energia in entrata e uscita separatamente senza perdere informazione nel saldo |
+| [UC-444](uc-444-edge-ai-label-preserving-metamorphic-pair-ferry.md) | Edge AI/Romeo: test metamorfici su coppie | distinguere stabilità della predizione, correttezza e coppie non comparabili |
+
+Vedi [indice del 29 dicembre](INDEX-2026-12-29.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
