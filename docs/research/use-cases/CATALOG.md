@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-29** (UC-001–UC-444 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-30** (UC-001–UC-447 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -1010,3 +1010,13 @@ Vedi [indice del 28 dicembre](INDEX-2026-12-28.md) per confronto anti-duplicati,
 | [UC-444](uc-444-edge-ai-label-preserving-metamorphic-pair-ferry.md) | Edge AI/Romeo: test metamorfici su coppie | distinguere stabilità della predizione, correttezza e coppie non comparabili |
 
 Vedi [indice del 29 dicembre](INDEX-2026-12-29.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-30 — crossed receiver trials, areal rainfall and keyboard task readiness
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-445](uc-445-school-board-station-crossed-receiver-trial.md) | Rete scolastica: scambio incrociato schede/postazioni | separare differenze di scheda, sede e interazione tramite blocchi incrociati |
+| [UC-446](uc-446-school-areal-rainfall-weighted-coverage-ferry.md) | IoT: media areale di precipitazione con copertura | ricomporre contributi spaziali a dominio fisso senza trasformare lacune in zero |
+| [UC-447](uc-447-raiatea-offline-keyboard-task-readiness-gate.md) | Raiatea: navigazione da tastiera offline | verificare task da tastiera su release e profilo esatti, senza certificazione globale |
+
+Vedi [indice del 30 dicembre](INDEX-2026-12-30.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
