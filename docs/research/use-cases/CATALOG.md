@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-30** (UC-001–UC-447 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2026-12-31** (UC-001–UC-450 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -1020,3 +1020,13 @@ Vedi [indice del 29 dicembre](INDEX-2026-12-29.md) per confronto anti-duplicati,
 | [UC-447](uc-447-raiatea-offline-keyboard-task-readiness-gate.md) | Raiatea: navigazione da tastiera offline | verificare task da tastiera su release e profilo esatti, senza certificazione globale |
 
 Vedi [indice del 30 dicembre](INDEX-2026-12-30.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2026-12-31 — multiflow service, pan evaporation and Unicode search
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-448](uc-448-school-temporal-multiflow-max-min-service-trial.md) | Rete scolastica: equità tra più flussi su contatti condivisi | confrontare throughput totale e quota minima servita entro scadenza con capacità temporali condivise |
+| [UC-449](uc-449-school-pan-evaporation-water-balance-ferry.md) | IoT: evaporazione da vaschetta con bilancio e lacune | separare evaporazione, pioggia, rabbocchi e perdite non spiegate in misure scolastiche |
+| [UC-450](uc-450-raiatea-offline-unicode-search-profile-source-anchor.md) | Raiatea: ricerca Unicode offline con ancoraggio alla sorgente | recuperare varianti testuali senza confondere simboli tecnici o alterare byte e citazioni |
+
+Vedi [indice del 31 dicembre](INDEX-2026-12-31.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
