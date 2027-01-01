@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2026-12-31** (UC-001–UC-450 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2027-01-01** (UC-001–UC-453 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -1030,3 +1030,13 @@ Vedi [indice del 30 dicembre](INDEX-2026-12-30.md) per confronto anti-duplicati,
 | [UC-450](uc-450-raiatea-offline-unicode-search-profile-source-anchor.md) | Raiatea: ricerca Unicode offline con ancoraggio alla sorgente | recuperare varianti testuali senza confondere simboli tecnici o alterare byte e citazioni |
 
 Vedi [indice del 31 dicembre](INDEX-2026-12-31.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2027-01-01 — contact order, load-cell creep and affine units
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-451](uc-451-school-temporal-contact-order-counterfactual-trial.md) | Rete scolastica: ordine controfattuale dei contatti | isolare l'effetto dell'ordine temporale mantenendo coppie, conteggi e capacità nel modello |
+| [UC-452](uc-452-school-load-cell-creep-recovery-evidence-ferry.md) | IoT/DNATrace: pesata sotto carico costante e recupero | distinguere variazioni della lettura, condizioni del banco e recupero dello zero |
+| [UC-453](uc-453-raiatea-iot-affine-unit-point-interval-conversion-gate.md) | Raiatea/IoT: conversione tipizzata punto/intervallo | non applicare offset alle differenze, conservando profilo, precisione e ancoraggio alla sorgente |
+
+Vedi [indice del 1 gennaio](INDEX-2027-01-01.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
