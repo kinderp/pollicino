@@ -11,7 +11,7 @@ Core rules remain unchanged:
 - treat emergency/safety scenarios as controlled experiments until independently validated;
 - protect identity, location, content metadata and authorization at the application layer.
 
-Last synchronized: **2027-01-01** (UC-001–UC-453 contiguous on this research branch; documentation proposals, not implemented claims).
+Last synchronized: **2027-01-02** (UC-001–UC-456 contiguous on this research branch; documentation proposals, not implemented claims).
 
 | ID | Use case | Short purpose |
 |---|---|---|
@@ -1040,3 +1040,13 @@ Vedi [indice del 31 dicembre](INDEX-2026-12-31.md) per confronto anti-duplicati,
 | [UC-453](uc-453-raiatea-iot-affine-unit-point-interval-conversion-gate.md) | Raiatea/IoT: conversione tipizzata punto/intervallo | non applicare offset alle differenze, conservando profilo, precisione e ancoraggio alla sorgente |
 
 Vedi [indice del 1 gennaio](INDEX-2027-01-01.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
+
+## Additions 2027-01-02 — shared broadcast cost, logarithmic pH and conditional precision
+
+| ID | Use case | Short purpose |
+|---|---|---|
+| [UC-454](uc-454-school-temporal-broadcast-joint-recipient-cost-trial.md) | Rete scolastica: costo condiviso di una trasmissione a più riceventi | confrontare costo TX per consegna a più destinatari con ricezioni congiunte e contatti successivi |
+| [UC-455](uc-455-school-ph-logarithmic-activity-summary-ferry.md) | IoT/Raiatea: aggregazione del pH su scala logaritmica | distinguere media dei pH e trasformazione della media delle attività senza dedurre il pH di una miscela |
+| [UC-456](uc-456-edge-ai-prevalence-conditioned-positive-predictive-value-ferry.md) | Edge AI: precisione positiva condizionata alla frequenza degli eventi | separare precisione osservata e proiezioni condizionate a frequenze di classe differenti |
+
+Vedi [indice del 2 gennaio](INDEX-2027-01-02.md) per confronto anti-duplicati, attori, bearer, software, hardware, privacy e scenario messinese. **Solo documentazione:** nessun test software o fisico eseguito; nessuna modifica al PHY LoRa congelato, MAC, firmware o driver.
